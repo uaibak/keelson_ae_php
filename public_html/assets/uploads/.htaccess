@@ -1,0 +1,5 @@
+Options -Indexes
+
+<FilesMatch "\.(php|phtml|phar|pl|py|cgi|asp|aspx|js|sh|bash)$">
+    Require all denied
+</FilesMatch>
